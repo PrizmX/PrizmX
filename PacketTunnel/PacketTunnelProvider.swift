@@ -319,6 +319,9 @@ final class PacketTunnelProvider: NEPacketTunnelProvider {
                     completionHandler?(try? TunnelIPC.encode(.failure(error.localizedDescription)))
                 }
             }
+        case .fetchDNSCache:
+            let entries = engine?.dns.cacheSnapshot() ?? []
+            completionHandler?(try? TunnelIPC.encode(.success(dnsCache: entries)))
         case .clearFlows:
             engine?.traffic.clearRecent()
             completionHandler?(try? TunnelIPC.encode(.success()))
