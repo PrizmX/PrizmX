@@ -2,5 +2,5 @@
 # Format: <repo>=<full commit SHA>. Regenerate with
 # scripts/update_dependencies_lock.sh; do not edit by hand.
 PrizmX-Foundation=5ba6b157e38bfc167e66e4f4d2091c68db43f00d
-PrizmX-Kit=c14fa712ab5466312fd43d5c1c534d55af936eee
+PrizmX-Kit=74b5a06d819169e3b63e1868cecd27428dae1dca
 SwiftTCP=9d3b7ab5eebe9fdc8f705d7b51fe3b09bc898d5f
