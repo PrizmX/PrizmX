@@ -1,6 +1,6 @@
 # Sibling repositories pinned for CI and release builds.
 # Format: <repo>=<full commit SHA>. Regenerate with
 # scripts/update_dependencies_lock.sh; do not edit by hand.
-PrizmX-Foundation=5ba6b157e38bfc167e66e4f4d2091c68db43f00d
-PrizmX-Kit=74b5a06d819169e3b63e1868cecd27428dae1dca
+PrizmX-Foundation=d73d6fc72e335e563bb1f9a7d1d49c7faec49583
+PrizmX-Kit=62fa614843c1437c194e049bf0ab9f267ee2604c
 SwiftTCP=9d3b7ab5eebe9fdc8f705d7b51fe3b09bc898d5f
